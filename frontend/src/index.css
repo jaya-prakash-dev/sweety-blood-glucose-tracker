@@ -1,0 +1,27 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+/* Form Elements */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
